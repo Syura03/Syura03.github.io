@@ -169,9 +169,3 @@ section{position:relative}
   .choice h3{font-size:88px}
 }
 
-/* gameplay video */
-.player{position:relative;max-width:1280px;margin:0 auto;border:1px solid rgba(210,184,135,.45);background:#000;box-shadow:0 40px 90px rgba(0,0,0,.7),0 0 0 8px rgba(10,30,35,.6)}
-.player::before,.player::after{content:"";position:absolute;top:-5px;width:9px;height:9px;background:var(--gold);transform:rotate(45deg);z-index:1}
-.player::before{left:-5px}.player::after{right:-5px}
-.player video{display:block;width:100%;aspect-ratio:16/9;background:#000}
-.play-cap{text-align:center;color:var(--teal);letter-spacing:.08em;margin-top:28px;font-size:15px}
