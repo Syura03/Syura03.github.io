@@ -14,6 +14,7 @@ document.querySelectorAll('.video').forEach((box) => {
   const v = box.querySelector('video'), b = box.querySelector('.play');
   if (!v || !b) return;
   b.addEventListener('click', () => { if (v.querySelector('source')?.src || v.src) { b.hidden = true; v.controls = true; v.play(); } });
+  v.addEventListener('play', () => { b.hidden = true; v.controls = true; });
 });
 
 // 미리보기용: 주소 끝에 #static 을 붙이면 애니메이션 없이 모두 표시

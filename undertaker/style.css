@@ -100,6 +100,7 @@ section{position:relative}
 .play{position:relative;z-index:1;width:116px;height:116px;border-radius:50%;border:3px solid #E8452C;background:#141414;display:grid;place-items:center;cursor:pointer;transition:transform .2s,box-shadow .2s}
 .play::after{content:"";border-left:40px solid #E8452C;border-top:24px solid transparent;border-bottom:24px solid transparent;margin-left:10px}
 .play:hover{transform:scale(1.06);box-shadow:0 0 40px rgba(232,69,44,.35)}
+.play[hidden]{display:none}
 .caption{text-align:center;color:var(--ink-soft);margin-top:40px}
 
 /* ---------- features ---------- */
